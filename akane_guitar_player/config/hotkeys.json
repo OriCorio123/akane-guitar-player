@@ -1,0 +1,15 @@
+{
+  "_comment": "Edit these hotkeys. Do NOT bind a bare note key (a-l,;,',Enter,q-p,[],1-0,-,=). Use F-keys or add ctrl/alt modifiers.",
+  "play_pause":     "f8",
+  "stop":           "f9",
+  "restart":        "f10",
+  "next_song":      "ctrl+alt+right",
+  "prev_song":      "ctrl+alt+left",
+  "speed_up":       "ctrl+alt+up",
+  "speed_down":     "ctrl+alt+down",
+  "transpose_up":   "ctrl+alt+pageup",
+  "transpose_down": "ctrl+alt+pagedown",
+  "melody_only":    "ctrl+alt+m",
+  "toggle_overlay": "ctrl+alt+o",
+  "beeps_enabled":  true
+}

@@ -1,0 +1,11 @@
+{
+  "_comment": "36-key chromatic layout E3..D#6 (MIDI 52..87). Edit for other games.",
+  "low_midi": 52,
+  "high_midi": 87,
+  "rows": {
+    "BASS": ["a","s","d","f","g","h","j","k","l",";","'","enter"],
+    "MID":  ["q","w","e","r","t","y","u","i","o","p","[","]"],
+    "TRE":  ["1","2","3","4","5","6","7","8","9","0","-","="]
+  },
+  "row_order": ["BASS","MID","TRE"]
+}

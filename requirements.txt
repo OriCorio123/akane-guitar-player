@@ -1,0 +1,19 @@
+# Game Piano Player – Python dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Optional extras (not auto-installed; the app detects them at runtime):
+#   pip install basic-pitch            # audio transcription (pulls tensorflow)
+#   pip install homr onnxruntime       # image OMR fallback
+#   pip install pdf2image              # PDF page splitting for homr
+#   pip install tkinterdnd2            # drag-and-drop support
+#
+# Optional external tool:
+#   Audiveris (needs Java) – set AUDIVERIS env var to its executable
+
+mido>=1.3.2
+music21>=9.1.0
+pyguitarpro>=0.6
+pydirectinput>=1.0.4
+keyboard>=0.13.5
+pytest>=8.0.0
+pytest-timeout>=2.3.1
