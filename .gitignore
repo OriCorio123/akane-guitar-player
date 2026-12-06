@@ -23,6 +23,5 @@ settings.json
 # Prototype, reference UI, and local docs excluded from repo
 game_guitar_player.py
 ANTIGRAVITY_PROMPT.md
-README.md
 UI_Target.html
 workflow.md
